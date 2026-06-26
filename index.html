@@ -1,0 +1,788 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Shaik Shaguftha | Full-Stack Engineer & Networks Specialist</title>
+
+    <!-- SEO Meta Tags -->
+    <meta name="description"
+        content="Portfolio of Shaik Shaguftha, a B.Tech Computer Science (Engineering Networks) student and Full-Stack Web Developer specialized in React.js, Django, MongoDB, and MySQL.">
+    <meta name="keywords"
+        content="Shaik Shaguftha, Full Stack Developer, Computer Science Networks, React, Django, Python, MongoDB, MySQL, Machine Learning, Portfolio">
+    <meta name="author" content="Shaik Shaguftha">
+
+    <!-- Open Graph Meta Tags -->
+    <meta property="og:title" content="Shaik Shaguftha | Portfolio">
+    <meta property="og:description"
+        content="Professional light-theme developer portfolio featuring database design, machine learning models, and responsive web components.">
+    <meta property="og:type" content="website">
+
+    <!-- Styling stylesheet -->
+    <link rel="stylesheet" href="style.css">
+
+    <!-- Tailwind CSS (Play CDN for utility responsiveness alongside Vanilla CSS design system) -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            darkMode: 'class',
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['Outfit', 'sans-serif'],
+                        mono: ['"JetBrains Mono"', 'monospace'],
+                    }
+                }
+            }
+        }
+    </script>
+</head>
+
+<body class="selection:bg-slate-900 selection:text-white dark:selection:bg-teal-300 dark:selection:text-slate-950">
+
+    <!-- Preloader -->
+    <div id="preloader">
+        <div class="text-center">
+            <div class="preloader-name">
+                <span>SHAIK SHAGUFTHA</span>
+            </div>
+            <div class="font-mono text-[0.65rem] tracking-[0.25em] text-teal-700 dark:text-teal-400 uppercase mt-2">
+                Full-Stack Engineer &bull; Networks Specialist
+            </div>
+        </div>
+        <div>
+            <div class="preloader-bar-track">
+                <div class="preloader-bar-fill" id="preloader-bar"></div>
+            </div>
+            <div class="preloader-status-container">
+                <span id="preloader-status">INITIALIZING</span>
+                <span id="preloader-pct">0%</span>
+            </div>
+        </div>
+    </div>
+
+    <!-- Background Layer & Interactive Canvas -->
+    <div class="noise-overlay"></div>
+
+    <!-- Glowing Aurora Background Blobs -->
+    <div class="bg-blobs-container">
+        <div class="blob blob-1"></div>
+        <div class="blob blob-2"></div>
+        <div class="blob blob-3"></div>
+    </div>
+
+
+    <!-- Main View Content Layer -->
+    <div class="content-layer">
+
+        <!-- Sticky Navigation Bar -->
+        <nav id="main-nav"
+            class="fixed top-0 w-full z-50 py-7 px-6 md:px-16 flex justify-between items-center text-slate-900 dark:text-slate-100">
+            <div class="font-display font-extrabold text-xl tracking-tighter hover-target">S.S.</div>
+            <div class="flex gap-4 md:gap-8 items-center">
+                <span class="eyebrow hidden lg:block text-slate-400 dark:text-slate-500">Available for
+                    Opportunities</span>
+                <span id="live-clock"
+                    class="font-mono text-xs font-semibold px-3 py-1 bg-white/40 dark:bg-slate-900/30 border border-slate-200/50 dark:border-slate-800/40 rounded-full backdrop-blur-md">IST
+                    00:00:00</span>
+
+                <!-- Theme Toggle Button -->
+                <button id="theme-toggle"
+                    class="hover-target p-2 border.5 border-slate-200 dark:border-slate-800 rounded-full hover:bg-slate-900 hover:text-white dark:hover:bg-white dark:hover:text-slate-950 transition-all bg-white/40 dark:bg-slate-900/30 backdrop-blur-md"
+                    aria-label="Toggle light and dark theme mode">
+                    <!-- Sun Icon -->
+                    <svg id="icon-sun" class="w-4 h-4 hidden" fill="none" stroke="currentColor" stroke-width="2"
+                        viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round"
+                            d="M12 3v1m0 16v1m9-9h-1M4 12H3m15.364 6.364l-.707-.707M6.343 6.343l-.707-.707m12.728 0l-.707.707M6.343 17.657l-.707.707M16 12a4 4 0 11-8 0 4 4 0 018 0z" />
+                    </svg>
+                    <!-- Moon Icon -->
+                    <svg id="icon-moon" class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2"
+                        viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round"
+                            d="M20.354 15.354A9 9 0 018.646 3.646 9.003 9.003 0 0012 21a9.003 9.003 0 008.354-5.646z" />
+                    </svg>
+                </button>
+            </div>
+        </nav>
+
+        <!-- Act I: Hero Screen Section -->
+        <section id="hero" class="min-h-screen flex flex-col justify-end pb-20 md:pb-28 px-6 md:px-16 relative">
+            <div class="w-full max-w-screen-xl mx-auto">
+                <p class="eyebrow mb-4 reveal delay-100 text-teal-700 dark:text-teal-400">B.Tech Student &bull;
+                    Madanapalle Institute of Technology & Science</p>
+                <h1 class="massive-text text-slate-900 dark:text-slate-100 reveal delay-200 leading-none">
+                    SHAIK<br><span class="gradient-text">SHAGUFTHA</span>
+                </h1>
+
+                <div class="grid grid-cols-1 md:grid-cols-12 gap-8 mt-12 reveal delay-300">
+                    <div class="md:col-span-5 border-t border-slate-200/80 dark:border-slate-800/40 pt-4">
+                        <p class="text-sm font-light text-slate-600 dark:text-slate-400 leading-relaxed">
+                            I construct high-performance full-stack web architectures and pre-trained machine learning
+                            pipelines. Crafting systems with robust database schemas and intuitive React components.
+                        </p>
+                    </div>
+                    <div class="md:col-span-4 border-t border-slate-200/80 dark:border-slate-800/40 pt-4">
+                        <p class="text-sm font-light text-slate-600 dark:text-slate-400 leading-relaxed">
+                            Majoring in Computer Science and Engineering Networks. Developing clean, scalable
+                            architectures with a focus on databases (MySQL, MongoDB) and API design (Django REST
+                            framework).
+                        </p>
+                    </div>
+                    <div class="md:col-span-3 flex items-end justify-start md:justify-end">
+                        <a href="#work"
+                            class="font-mono text-xs uppercase tracking-widest text-slate-400 dark:text-slate-500 hover:text-teal-700 dark:hover:text-teal-400 transition-colors flex items-center gap-2 hover-target">
+                            Inspect Systems <span class="animate-bounce">&darr;</span>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Act II: Stats Strip Section -->
+        <section id="stats" class="py-16 px-6 md:px-16">
+            <div class="max-w-screen-xl mx-auto">
+                <div
+                    class="glass-strong grid grid-cols-2 md:grid-cols-4 gap-0 overflow-hidden border border-slate-200/80 dark:border-slate-800/40 rounded-2xl reveal">
+                    <div
+                        class="p-6 md:p-8 border-b md:border-b-0 border-r border-slate-100 dark:border-slate-800/40 text-center">
+                        <div class="stat-number font-display text-slate-800 dark:text-slate-200" data-target="848"
+                            data-is-cgpa="true" data-suffix="/10.0">0.00</div>
+                        <div class="eyebrow mt-2 text-slate-400 dark:text-slate-500">CGPA Score</div>
+                    </div>
+                    <div
+                        class="p-6 md:p-8 border-b md:border-b-0 md:border-r border-slate-100 dark:border-slate-800/40 text-center">
+                        <div class="stat-number font-display text-slate-800 dark:text-slate-200" data-target="4">0</div>
+                        <div class="eyebrow mt-2 text-slate-400 dark:text-slate-500">Projects Built</div>
+                    </div>
+                    <div class="p-6 md:p-8 border-r border-slate-100 dark:border-slate-800/40 text-center">
+                        <div class="stat-number font-display text-slate-800 dark:text-slate-200" data-target="1">0</div>
+                        <div class="eyebrow mt-2 text-slate-400 dark:text-slate-500">Internship Completed</div>
+                    </div>
+                    <div class="p-6 md:p-8 text-center">
+                        <div class="stat-number font-display text-slate-800 dark:text-slate-200" data-target="5">0</div>
+                        <div class="eyebrow mt-2 text-slate-400 dark:text-slate-500">Certifications</div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Act III: Selected Deployed Systems & Projects -->
+        <section id="work" class="py-24 px-6 md:px-16 max-w-screen-xl mx-auto">
+            <div class="mb-16 reveal">
+                <p class="eyebrow mb-2">01 / SELECTED WORK</p>
+                <h2
+                    class="font-display text-4xl md:text-5xl font-extrabold tracking-tight text-slate-900 dark:text-white">
+                    Projects</h2>
+                <div class="divider-glow mt-6 w-24"></div>
+            </div>
+
+            <!-- Projects Responsive Grid -->
+            <div class="grid grid-cols-1 md:grid-cols-12 gap-8">
+
+                <!-- Project 1: Online Food Delivery System (Swiggy/Zomato Clone) -->
+                <div class="glass-panel md:col-span-8 p-8 md:p-10 hover-target reveal flex flex-col justify-between">
+                    <div>
+                        <div class="flex justify-between items-start mb-6">
+                            <span class="tag-chip">Full Stack Application</span>
+                            <span class="font-mono text-xs text-slate-400">MongoDB / NoSQL</span>
+                        </div>
+                        <h3 class="font-display text-2xl md:text-3xl font-bold mb-4 text-slate-900 dark:text-white">
+                            Online Food Delivery System</h3>
+                        <p
+                            class="text-slate-600 dark:text-slate-400 text-sm md:text-base font-light leading-relaxed mb-6">
+                            A complete full-stack replication of Zomato/Swiggy order pipelines. Built a robust database
+                            schema using MongoDB to structure complex non-relational document associations for
+                            restaurant menus, dynamic user orders, cart workflows, and review integrations. Implemented
+                            responsive admin panels for order management.
+                        </p>
+                    </div>
+                    <div class="border-t border-slate-200/50 dark:border-slate-800/40 pt-6">
+                        <div class="flex flex-wrap gap-2 text-xs font-mono text-slate-500 dark:text-slate-400">
+                            <span
+                                class="bg-slate-100 dark:bg-slate-900/60 px-3 py-1.5 rounded-md border border-slate-200/60 dark:border-slate-800/40">MongoDB</span>
+                            <span
+                                class="bg-slate-100 dark:bg-slate-900/60 px-3 py-1.5 rounded-md border border-slate-200/60 dark:border-slate-800/40">React.js</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Project 2: Figma Dashboard Clone -->
+                <div class="glass-panel md:col-span-4 p-8 hover-target reveal delay-100 flex flex-col justify-between">
+                    <div>
+                        <div class="flex justify-between items-start mb-6">
+                            <span class="tag-chip font-mono text-xs">UI/UX Rebuild</span>
+                        </div>
+                        <h3 class="font-display text-xl font-bold mb-3 text-slate-900 dark:text-white">Figma Dashboard
+                            Clone</h3>
+                        <p class="text-slate-600 dark:text-slate-400 text-sm font-light leading-relaxed mb-6">
+                            Replicated a complex analytics dashboard interface. Mastered advanced auto-layout
+                            constraints, responsive components, nesting grids, and interactive prototyping elements in
+                            Figma to align with pixel-perfect web standards.
+                        </p>
+                    </div>
+                    <div class="border-t border-slate-200/50 dark:border-slate-800/40 pt-4">
+                        <div class="flex flex-wrap gap-2 text-xs font-mono text-slate-500 dark:text-slate-400">
+                            <span
+                                class="bg-slate-100 dark:bg-slate-900/60 px-3 py-1 rounded-md border border-slate-200/60 dark:border-slate-800/40">Figma</span>
+                            <span
+                                class="bg-slate-100 dark:bg-slate-900/60 px-3 py-1 rounded-md border border-slate-200/60 dark:border-slate-800/40">Auto-Layout</span>
+                            <span
+                                class="bg-slate-100 dark:bg-slate-900/60 px-3 py-1 rounded-md border border-slate-200/60 dark:border-slate-800/40">Responsive
+                                Design</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Project 3: Placement Management System -->
+                <div class="glass-panel md:col-span-5 p-8 hover-target reveal flex flex-col justify-between">
+                    <div>
+                        <div class="flex justify-between items-start mb-6">
+                            <span class="tag-chip font-mono text-xs">Database Architecture</span>
+                        </div>
+                        <h3 class="font-display text-xl font-bold mb-3 text-slate-900 dark:text-white">Placement
+                            Management System</h3>
+                        <p class="text-slate-600 dark:text-slate-400 text-sm font-light leading-relaxed mb-6">
+                            An administration manager to coordinate student campus placements. Developed optimized SQL
+                            procedures, complex joins, and nested subqueries to track eligibility matrices, interview
+                            rounds, and selection statuses across academic divisions.
+                        </p>
+                    </div>
+                    <div class="border-t border-slate-200/50 dark:border-slate-800/40 pt-4">
+                        <div class="flex flex-wrap gap-2 text-xs font-mono text-slate-500 dark:text-slate-400">
+                            <span
+                                class="bg-slate-100 dark:bg-slate-900/60 px-3 py-1 rounded-md border border-slate-200/60 dark:border-slate-800/40">MySQL</span>
+                            <span
+                                class="bg-slate-100 dark:bg-slate-900/60 px-3 py-1 rounded-md border border-slate-200/60 dark:border-slate-800/40">Relational
+                                DB</span>
+                            <span
+                                class="bg-slate-100 dark:bg-slate-900/60 px-3 py-1 rounded-md border border-slate-200/60 dark:border-slate-800/40">SQL
+                                Joins</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Project 4: Credit Risk Analysis & Loan Default Prediction -->
+                <div class="glass-panel md:col-span-7 p-8 hover-target reveal delay-100 flex flex-col justify-between">
+                    <div>
+                        <div class="flex justify-between items-start mb-6">
+                            <span class="tag-chip font-mono text-xs">Machine Learning</span>
+                        </div>
+                        <h3 class="font-display text-xl font-bold mb-3 text-slate-900 dark:text-white">Credit Risk &
+                            Loan Prediction</h3>
+                        <p class="text-slate-600 dark:text-slate-400 text-sm font-light leading-relaxed mb-6">
+                            A predictive data pipeline analyzing financial default probabilities. Cleaned and
+                            preprocessed large scale credit profiles using Pandas and NumPy, applied synthetic
+                            oversampling (SMOTE) to balance classes, and trained Scikit-learn and XGBoost model
+                            ensembles scoring high validation accuracy.
+                        </p>
+                    </div>
+                    <div class="border-t border-slate-200/50 dark:border-slate-800/40 pt-4">
+                        <div class="flex flex-wrap gap-2 text-xs font-mono text-slate-500 dark:text-slate-400">
+                            <span
+                                class="bg-slate-100 dark:bg-slate-900/60 px-3 py-1 rounded-md border border-slate-200/60 dark:border-slate-800/40">Python</span>
+                            <span
+                                class="bg-slate-100 dark:bg-slate-900/60 px-3 py-1 rounded-md border border-slate-200/60 dark:border-slate-800/40">XGBoost</span>
+                            <span
+                                class="bg-slate-100 dark:bg-slate-900/60 px-3 py-1 rounded-md border border-slate-200/60 dark:border-slate-800/40">Scikit-Learn</span>
+                            <span
+                                class="bg-slate-100 dark:bg-slate-900/60 px-3 py-1 rounded-md border border-slate-200/60 dark:border-slate-800/40">Pandas
+                                / NumPy</span>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </section>
+
+        <!-- Act IV: Experience Timeline & Academics -->
+        <section id="experience"
+            class="py-24 px-6 md:px-16 bg-slate-100/30 dark:bg-slate-950/20 border-y border-slate-200/50 dark:border-slate-900/40">
+            <div class="max-w-screen-xl mx-auto grid grid-cols-1 lg:grid-cols-12 gap-12">
+
+                <!-- Left Column: Timeline -->
+                <div class="lg:col-span-7">
+                    <div class="mb-12 reveal">
+                        <p class="eyebrow mb-2">02 / PROFESSIONAL JOURNEY</p>
+                        <h2 class="font-display text-3xl md:text-4xl font-extrabold text-slate-900 dark:text-white">
+                            Experience</h2>
+                    </div>
+
+                    <div class="space-y-8">
+                        <div class="timeline-item reveal">
+                            <div class="timeline-dot"></div>
+                            <div class="flex justify-between items-start mb-2">
+                                <h3 class="font-display font-bold text-lg text-slate-950 dark:text-slate-100">Full Stack
+                                    Intern</h3>
+                                <span class="font-mono text-xs text-slate-400">June 2025 – July 2025</span>
+                            </div>
+                            <h4 class="font-mono text-xs font-semibold text-teal-700 dark:text-teal-400 mb-3 uppercase">
+                                Asar IT Technologies</h4>
+                            <ul
+                                class="text-sm font-light text-slate-600 dark:text-slate-400 space-y-2 list-disc pl-4 leading-relaxed">
+                                <li>Developed a full-stack food ordering application with React.js, Django, JavaScript,
+                                    and SQLite/MySQL incorporating cart logic, menus, and orders.</li>
+                                <li>Integrated secure REST APIs using Axios handles for auth routing, user token stores,
+                                    and transactional pipelines.</li>
+                                <li>Constructed a secure management admin console dashboard with protected UI routers
+                                    and Git version control workflows.</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Right Column: Education & Academic Tracking -->
+                <div class="lg:col-span-5">
+                    <div class="mb-12 reveal">
+                        <p class="eyebrow mb-2">ACADEMIC PROFILE</p>
+                        <h2 class="font-display text-3xl md:text-4xl font-extrabold text-slate-900 dark:text-white">
+                            Education</h2>
+                    </div>
+
+                    <div class="glass-panel p-6 md:p-8 reveal flex flex-col justify-between h-fit">
+                        <div>
+                            <div class="flex justify-between items-center mb-4">
+                                <span class="tag-chip font-mono text-[0.6rem]">Ongoing</span>
+                                <span class="font-mono text-xs text-slate-400">2023 – Present</span>
+                            </div>
+                            <h3 class="font-display font-bold text-lg text-slate-950 dark:text-slate-100">B.Tech
+                                (Computer Science & Engineering Networks)</h3>
+                            <h4 class="font-mono text-xs text-slate-400 mt-1 mb-6">Madanapalle Institute of Technology &
+                                Science</h4>
+
+                            <div class="space-y-2">
+                                <div class="flex justify-between text-sm font-mono font-bold">
+                                    <span class="text-slate-500">CGPA</span>
+                                    <span class="text-teal-700 dark:text-teal-400">8.48 / 10.0</span>
+                                </div>
+                                <div class="skill-bar-track">
+                                    <div class="skill-bar-fill" style="transform: scaleX(0);" data-width="0.848"></div>
+                                </div>
+                            </div>
+                        </div>
+                        <div
+                            class="mt-6 border-t border-slate-200/50 dark:border-slate-800/40 pt-4 font-mono text-[0.7rem] text-slate-400">
+                            Core Focus: Network Routing Protocols, Computer Systems Architecture, Web Stack Security
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </section>
+
+        <!-- Act V: Capabilities Dual Marquee Stack & Certifications -->
+        <section id="capabilities" class="py-24 overflow-hidden">
+            <div class="max-w-screen-xl mx-auto px-6 md:px-16 mb-16 text-center">
+                <p class="eyebrow mb-2">03 / STACK & CAPABILITIES</p>
+                <h2 class="font-display text-3xl md:text-4xl font-extrabold text-slate-900 dark:text-white">Technologies
+                    & Tools</h2>
+                <div class="divider-glow mx-auto mt-4 w-20"></div>
+            </div>
+
+            <!-- Marquee Row 1 (Languages & Frameworks) -->
+            <div class="marquee-wrapper mb-6">
+                <div class="marquee-track">
+                    <!-- Python -->
+                    <div class="tech-card">
+                        <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/python/python-original.svg"
+                            class="w-7 h-7" alt="Python logo">
+                        <span class="font-mono text-xs font-bold text-slate-700 dark:text-slate-200">Python</span>
+                    </div>
+                    <!-- JavaScript -->
+                    <div class="tech-card">
+                        <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/javascript/javascript-original.svg"
+                            class="w-7 h-7" alt="JavaScript logo">
+                        <span class="font-mono text-xs font-bold text-slate-700 dark:text-slate-200">JavaScript</span>
+                    </div>
+                    <!-- HTML5 -->
+                    <div class="tech-card">
+                        <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/html5/html5-original.svg"
+                            class="w-7 h-7" alt="HTML5 logo">
+                        <span class="font-mono text-xs font-bold text-slate-700 dark:text-slate-200">HTML5</span>
+                    </div>
+                    <!-- CSS3 -->
+                    <div class="tech-card">
+                        <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/css3/css3-original.svg"
+                            class="w-7 h-7" alt="CSS3 logo">
+                        <span class="font-mono text-xs font-bold text-slate-700 dark:text-slate-200">CSS3</span>
+                    </div>
+                    <!-- React -->
+                    <div class="tech-card">
+                        <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/react/react-original.svg"
+                            class="w-7 h-7" alt="React logo">
+                        <span class="font-mono text-xs font-bold text-slate-700 dark:text-slate-200">React.js</span>
+                    </div>
+                    <!-- Django -->
+                    <div class="tech-card">
+                        <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/django/django-plain.svg"
+                            class="w-7 h-7 invert-dark" alt="Django logo">
+                        <span class="font-mono text-xs font-bold text-slate-700 dark:text-slate-200">Django</span>
+                    </div>
+
+                    <!-- Repeat for endless scroll loop -->
+                    <div class="tech-card">
+                        <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/python/python-original.svg"
+                            class="w-7 h-7" alt="Python logo">
+                        <span class="font-mono text-xs font-bold text-slate-700 dark:text-slate-200">Python</span>
+                    </div>
+                    <div class="tech-card">
+                        <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/javascript/javascript-original.svg"
+                            class="w-7 h-7" alt="JavaScript logo">
+                        <span class="font-mono text-xs font-bold text-slate-700 dark:text-slate-200">JavaScript</span>
+                    </div>
+                    <div class="tech-card">
+                        <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/html5/html5-original.svg"
+                            class="w-7 h-7" alt="HTML5 logo">
+                        <span class="font-mono text-xs font-bold text-slate-700 dark:text-slate-200">HTML5</span>
+                    </div>
+                    <div class="tech-card">
+                        <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/css3/css3-original.svg"
+                            class="w-7 h-7" alt="CSS3 logo">
+                        <span class="font-mono text-xs font-bold text-slate-700 dark:text-slate-200">CSS3</span>
+                    </div>
+                    <div class="tech-card">
+                        <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/react/react-original.svg"
+                            class="w-7 h-7" alt="React logo">
+                        <span class="font-mono text-xs font-bold text-slate-700 dark:text-slate-200">React.js</span>
+                    </div>
+                    <div class="tech-card">
+                        <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/django/django-plain.svg"
+                            class="w-7 h-7 invert-dark" alt="Django logo">
+                        <span class="font-mono text-xs font-bold text-slate-700 dark:text-slate-200">Django</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Marquee Row 2 (Databases & Tools) -->
+            <div class="marquee-wrapper">
+                <div class="marquee-track reverse">
+                    <!-- MySQL -->
+                    <div class="tech-card">
+                        <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/mysql/mysql-original.svg"
+                            class="w-7 h-7" alt="MySQL logo">
+                        <span class="font-mono text-xs font-bold text-slate-700 dark:text-slate-200">MySQL</span>
+                    </div>
+                    <!-- MongoDB -->
+                    <div class="tech-card">
+                        <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/mongodb/mongodb-original.svg"
+                            class="w-7 h-7" alt="MongoDB logo">
+                        <span class="font-mono text-xs font-bold text-slate-700 dark:text-slate-200">MongoDB</span>
+                    </div>
+                    <!-- Git -->
+                    <div class="tech-card">
+                        <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/git/git-original.svg"
+                            class="w-7 h-7" alt="Git logo">
+                        <span class="font-mono text-xs font-bold text-slate-700 dark:text-slate-200">Git</span>
+                    </div>
+                    <!-- GitHub -->
+                    <div class="tech-card">
+                        <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/github/github-original.svg"
+                            class="w-7 h-7 invert-dark" alt="GitHub logo">
+                        <span class="font-mono text-xs font-bold text-slate-700 dark:text-slate-200">GitHub</span>
+                    </div>
+                    <!-- VS Code -->
+                    <div class="tech-card">
+                        <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/vscode/vscode-original.svg"
+                            class="w-7 h-7" alt="VS Code logo">
+                        <span class="font-mono text-xs font-bold text-slate-700 dark:text-slate-200">VS Code</span>
+                    </div>
+                    <!-- NumPy -->
+                    <div class="tech-card">
+                        <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/numpy/numpy-original.svg"
+                            class="w-7 h-7" alt="NumPy logo">
+                        <span class="font-mono text-xs font-bold text-slate-700 dark:text-slate-200">NumPy</span>
+                    </div>
+                    <!-- Pandas -->
+                    <div class="tech-card">
+                        <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/pandas/pandas-original.svg"
+                            class="w-7 h-7" alt="Pandas logo">
+                        <span class="font-mono text-xs font-bold text-slate-700 dark:text-slate-200">Pandas</span>
+                    </div>
+
+                    <!-- Repeat for endless scroll loop -->
+                    <div class="tech-card">
+                        <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/mysql/mysql-original.svg"
+                            class="w-7 h-7" alt="MySQL logo">
+                        <span class="font-mono text-xs font-bold text-slate-700 dark:text-slate-200">MySQL</span>
+                    </div>
+                    <div class="tech-card">
+                        <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/mongodb/mongodb-original.svg"
+                            class="w-7 h-7" alt="MongoDB logo">
+                        <span class="font-mono text-xs font-bold text-slate-700 dark:text-slate-200">MongoDB</span>
+                    </div>
+                    <div class="tech-card">
+                        <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/git/git-original.svg"
+                            class="w-7 h-7" alt="Git logo">
+                        <span class="font-mono text-xs font-bold text-slate-700 dark:text-slate-200">Git</span>
+                    </div>
+                    <div class="tech-card">
+                        <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/github/github-original.svg"
+                            class="w-7 h-7 invert-dark" alt="GitHub logo">
+                        <span class="font-mono text-xs font-bold text-slate-700 dark:text-slate-200">GitHub</span>
+                    </div>
+                    <div class="tech-card">
+                        <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/vscode/vscode-original.svg"
+                            class="w-7 h-7" alt="VS Code logo">
+                        <span class="font-mono text-xs font-bold text-slate-700 dark:text-slate-200">VS Code</span>
+                    </div>
+                    <div class="tech-card">
+                        <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/numpy/numpy-original.svg"
+                            class="w-7 h-7" alt="NumPy logo">
+                        <span class="font-mono text-xs font-bold text-slate-700 dark:text-slate-200">NumPy</span>
+                    </div>
+                    <div class="tech-card">
+                        <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/pandas/pandas-original.svg"
+                            class="w-7 h-7" alt="Pandas logo">
+                        <span class="font-mono text-xs font-bold text-slate-700 dark:text-slate-200">Pandas</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Certifications Sub-Section -->
+            <div class="max-w-screen-xl mx-auto px-6 md:px-16 mt-20">
+                <div class="mb-10 reveal">
+                    <h3 class="font-display text-2xl font-bold text-slate-900 dark:text-white">Credentials &
+                        Certifications</h3>
+                </div>
+
+                <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+                    <!-- Cert 1 -->
+                    <div class="glass-panel p-6 reveal hover-target">
+                        <div class="text-xs font-mono text-teal-700 dark:text-teal-400 mb-2 uppercase">ASAR IT</div>
+                        <h4 class="font-display font-semibold text-slate-900 dark:text-white mb-2 leading-tight">Python
+                            Full Stack Development</h4>
+                        <p class="text-xs text-slate-500 dark:text-slate-400">Asar IT Technologies &bull; Professional
+                            Certification</p>
+                    </div>
+                    <!-- Cert 2 -->
+                    <div class="glass-panel p-6 reveal delay-100 hover-target">
+                        <div class="text-xs font-mono text-teal-700 dark:text-teal-400 mb-2 uppercase">NPTEL</div>
+                        <h4 class="font-display font-semibold text-slate-900 dark:text-white mb-2 leading-tight">
+                            Understanding Incubation and Entrepreneurship</h4>
+                        <p class="text-xs text-slate-500 dark:text-slate-400">Germen-I Certificate Program &bull;
+                            Academic</p>
+                    </div>
+                    <!-- Cert 3 -->
+                    <div class="glass-panel p-6 reveal delay-200 hover-target">
+                        <div class="text-xs font-mono text-teal-700 dark:text-teal-400 mb-2 uppercase">Nasscom</div>
+                        <h4 class="font-display font-semibold text-slate-900 dark:text-white mb-2 leading-tight">Digital
+                            101, Acquiring Data</h4>
+                        <p class="text-xs text-slate-500 dark:text-slate-400">Nasscom E-Learning Certification &bull;
+                            Technical</p>
+                    </div>
+                    <!-- Cert 4 -->
+                    <div class="glass-panel p-6 reveal hover-target">
+                        <div class="text-xs font-mono text-teal-700 dark:text-teal-400 mb-2 uppercase">Guvi</div>
+                        <h4 class="font-display font-semibold text-slate-900 dark:text-white mb-2 leading-tight">
+                            Generative AI Basics</h4>
+                        <p class="text-xs text-slate-500 dark:text-slate-400">Guvi AI Platform &bull; Specialist
+                            Certification</p>
+                    </div>
+                    <!-- Cert 5 -->
+                    <div class="glass-panel p-6 reveal delay-100 hover-target">
+                        <div class="text-xs font-mono text-teal-700 dark:text-teal-400 mb-2 uppercase">ICT ACADEMY</div>
+                        <h4 class="font-display font-semibold text-slate-900 dark:text-white mb-2 leading-tight">
+                            Learnathon 2025</h4>
+                        <p class="text-xs text-slate-500 dark:text-slate-400">State-level Hack-Learning Program &bull;
+                            Recognition</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Act VI: Contact Form & CV Access Dossier -->
+        <section id="contact" class="py-28 px-6 md:px-16 border-t border-slate-200/50 dark:border-slate-900/40">
+            <div class="max-w-screen-xl mx-auto">
+                <div class="grid grid-cols-1 lg:grid-cols-12 gap-16">
+
+                    <!-- Details & Quick Access -->
+                    <div class="lg:col-span-5 flex flex-col justify-between reveal">
+                        <div>
+                            <p class="eyebrow mb-2">04 / DISCUSS PROJECTS</p>
+                            <h2
+                                class="font-display text-4xl md:text-5xl font-extrabold text-slate-900 dark:text-white mb-6">
+                                Let's Connect</h2>
+                            <p class="text-sm font-light text-slate-600 dark:text-slate-400 leading-relaxed mb-8">
+                                Open to discussions regarding internships, full-stack software engineer roles, machine
+                                learning data modeling, or relational database systems architecture.
+                            </p>
+                        </div>
+
+                        <div class="space-y-4">
+                            <!-- Dossier Button -->
+                            <button id="cv-open-btn"
+                                class="w-full flex justify-between items-center px-6 py-4 border border-slate-200 dark:border-slate-800 rounded-lg font-mono text-xs font-bold text-slate-800 dark:text-slate-200 hover:border-teal-700 dark:hover:border-teal-400 transition-all hover-target">
+                                <span>VIEW CURRICULUM VITAE</span>
+                                <span>[ACCESS DOSSIER] &rarr;</span>
+                            </button>
+
+                            <!-- Email -->
+                            <a href="mailto:shagufthashaik12@gmail.com"
+                                class="w-full flex justify-between items-center px-6 py-4 border border-slate-200 dark:border-slate-800 rounded-lg font-mono text-xs font-bold text-slate-800 dark:text-slate-200 hover:border-teal-700 dark:hover:border-teal-400 transition-all hover-target">
+                                <span>EMAIL</span>
+                                <span>shagufthashaik12@gmail.com</span>
+                            </a>
+
+                            <!-- GitHub -->
+                            <a href="https://github.com/SHAGUFTHASHAIK13" target="_blank"
+                                class="w-full flex justify-between items-center px-6 py-4 border border-slate-200 dark:border-slate-800 rounded-lg font-mono text-xs font-bold text-slate-800 dark:text-slate-200 hover:border-teal-700 dark:hover:border-teal-400 transition-all hover-target">
+                                <span>GITHUB</span>
+                                <span>@SHAGUFTHASHAIK13 &rarr;</span>
+                            </a>
+
+                            <!-- LinkedIn -->
+                            <a href="https://linkedin.com/in/shaik-shaguftha" target="_blank"
+                                class="w-full flex justify-between items-center px-6 py-4 border border-slate-200 dark:border-slate-800 rounded-lg font-mono text-xs font-bold text-slate-800 dark:text-slate-200 hover:border-teal-700 dark:hover:border-teal-400 transition-all hover-target">
+                                <span>LINKEDIN</span>
+                                <span>shaik-shaguftha &rarr;</span>
+                            </a>
+                        </div>
+                    </div>
+
+                    <!-- Direct Message Contact Form -->
+                    <div class="lg:col-span-7 reveal delay-200">
+                        <form action="mailto:shagufthashaik12@gmail.com" method="POST" enctype="text/plain"
+                            class="glass-panel p-8 md:p-10 flex flex-col gap-6 w-full">
+                            <h3 class="font-display text-2xl font-bold text-slate-900 dark:text-white mb-2">Send Direct
+                                Message</h3>
+
+                            <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                                <div class="flex flex-col gap-2">
+                                    <label for="form-name"
+                                        class="font-mono text-[0.65rem] uppercase tracking-wider text-slate-400">Name</label>
+                                    <input id="form-name" type="text" name="Name" placeholder="Your Name" required
+                                        class="p-3 text-sm rounded-lg border border-slate-200 dark:border-slate-800 focus:ring-2 focus:ring-teal-700 focus:outline-none hover-target">
+                                </div>
+                                <div class="flex flex-col gap-2">
+                                    <label for="form-email"
+                                        class="font-mono text-[0.65rem] uppercase tracking-wider text-slate-400">Email
+                                        Address</label>
+                                    <input id="form-email" type="email" name="Email" placeholder="your@email.com"
+                                        required
+                                        class="p-3 text-sm rounded-lg border border-slate-200 dark:border-slate-800 focus:ring-2 focus:ring-teal-700 focus:outline-none hover-target">
+                                </div>
+                            </div>
+
+                            <div class="flex flex-col gap-2">
+                                <label for="form-message"
+                                    class="font-mono text-[0.65rem] uppercase tracking-wider text-slate-400">Message</label>
+                                <textarea id="form-message" name="Message" rows="5"
+                                    placeholder="Hi Shaguftha, I would like to discuss..." required
+                                    class="p-3 text-sm rounded-lg border border-slate-200 dark:border-slate-800 focus:ring-2 focus:ring-teal-700 focus:outline-none hover-target"></textarea>
+                            </div>
+
+                            <button type="submit" class="btn-primary hover-target mt-4">
+                                Send Message &rarr;
+                            </button>
+                        </form>
+                    </div>
+
+                </div>
+
+                <footer
+                    class="mt-24 border-t border-slate-200/50 dark:border-slate-800/40 pt-8 flex flex-col md:flex-row justify-between items-center text-xs font-mono text-slate-400">
+                    <p>&copy; 2026 Shaik Shaguftha. All rights reserved.</p>
+                </footer>
+            </div>
+        </section>
+
+    </div>
+
+    <!-- CV Modal Overlay (Dossier Panel) -->
+    <div id="cv-overlay">
+        <div id="cv-overlay-backdrop"></div>
+        <div id="cv-overlay-card">
+            <div class="cv-topbar bg-slate-50 dark:bg-slate-900/40">
+                <div>
+                    <h3 class="font-display font-bold text-slate-900 dark:text-white leading-tight">Curriculum Vitae
+                    </h3>
+                    <p class="font-mono text-[0.6rem] text-slate-400 tracking-wide uppercase mt-1">Dossier / Restricted
+                        Access</p>
+                </div>
+                <div class="flex gap-3 items-center">
+                    <button id="cv-download-btn"
+                        class="px-3 py-1.5 bg-teal-700 hover:bg-teal-800 text-white font-mono text-[0.65rem] font-bold rounded flex items-center gap-1.5 hover-target transition-all"
+                        aria-label="Download CV PDF">
+                        <svg width="11" height="11" fill="none" stroke="currentColor" viewBox="0 0 24 24"
+                            stroke-width="3">
+                            <path stroke-linecap="round" stroke-linejoin="round"
+                                d="M4 16v1a3 3 0 003 3h10a3 3 0 003-3v-1m-4-4l-4 4m0 0l-4-4m4 4V4" />
+                        </svg>
+                        Download PDF
+                    </button>
+                    <button id="cv-close-btn" class="cv-close-btn font-mono text-xs hover-target"
+                        aria-label="Close CV Overlay Modal">✕</button>
+                </div>
+            </div>
+
+            <div class="cv-content-area">
+                <!-- Name Block -->
+                <div class="text-center md:text-left border-b border-slate-200/50 dark:border-slate-800/40 pb-6 mb-4">
+                    <h2 class="font-display font-extrabold text-2xl text-slate-950 dark:text-white">SHAIK SHAGUFTHA</h2>
+                    <p class="font-mono text-xs text-teal-700 dark:text-teal-400 mt-1">shagufthashaik12@gmail.com &bull;
+                        +91 8688521108</p>
+                </div>
+
+                <!-- Summary -->
+                <h4 class="cv-section-title">Professional Summary</h4>
+                <p class="text-sm font-light text-slate-600 dark:text-slate-400 leading-relaxed">
+                    Motivated Computer Science student with hands-on experience in full-stack web development using
+                    React.js and Django. Skilled in REST API integration, user authentication, and responsive web
+                    application development. Proficient in building scalable solutions with modern frontend and backend
+                    technologies. Passionate about software development, problem-solving, and continuous learning.
+                </p>
+
+                <!-- Education -->
+                <h4 class="cv-section-title">Education</h4>
+                <p class="text-sm text-slate-700 dark:text-slate-300 font-medium">B.Tech (Computer Science & Engineering
+                    Networks) &bull; CGPA: 8.48/10.0</p>
+                <p class="text-xs text-slate-400 font-mono mt-1">Madanapalle Institute of Technology & Science (Aug 2023
+                    – Present)</p>
+
+                <!-- Experience -->
+                <h4 class="cv-section-title">Experience</h4>
+                <p class="text-sm text-slate-750 dark:text-slate-350 font-semibold text-slate-800 dark:text-slate-200">
+                    Full Stack Intern &bull; Asar IT Technologies</p>
+                <p class="text-xs text-slate-400 font-mono mt-1 mb-2">June 2025 – July 2025</p>
+                <ul class="text-xs font-light text-slate-600 dark:text-slate-400 space-y-1 list-disc pl-4">
+                    <li>Developed food ordering web application using React.js, Django, JavaScript, SQLite/MySQL.</li>
+                    <li>Integrated REST APIs and Axios for auth, user token management, and order processing.</li>
+                    <li>Built administration console with secure routes, protected login and Git version controls.</li>
+                </ul>
+
+                <!-- Skills -->
+                <h4 class="cv-section-title">Skills</h4>
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-4 text-xs font-mono text-slate-600 dark:text-slate-400">
+                    <div><strong>Languages:</strong> Python, HTML, CSS, JavaScript</div>
+                    <div><strong>Databases:</strong> MySQL, MongoDB</div>
+                    <div><strong>Frameworks/Libraries:</strong> React.js, Django, REST API, Pandas, NumPy, Scikit-learn,
+                        XGBoost</div>
+                    <div><strong>Tools:</strong> Git, GitHub, VS Code, Google Colab</div>
+                </div>
+
+                <!-- Projects -->
+                <h4 class="cv-section-title">Academic & Build Projects</h4>
+                <ul class="text-xs font-light text-slate-600 dark:text-slate-400 space-y-2 list-disc pl-4">
+                    <li><strong>Credit Risk Analysis & Loan Prediction:</strong> Built XGBoost models with SMOTE
+                        sampling to predict loan default risks.</li>
+                    <li><strong>Placement Management System:</strong> Configured MySQL relational joins tracking
+                        eligible lists and placements.</li>
+                    <li><strong>Online Food Delivery System (NoSQL):</strong> Structured MongoDB non-relational document
+                        chains matching menu items and orders.</li>
+                    <li><strong>Figma Dashboard:</strong> Rebuilt pixel-perfect analytic responsive dashboard using
+                        auto-layout.</li>
+                </ul>
+            </div>
+
+            <div class="cv-footer">
+                <span>LOCAL TIME: <span id="cv-time">IST 00:00:00</span></span>
+                <span>DOSSIER SOURCE: SHAGUFTHA_CV.PDF</span>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
